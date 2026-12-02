@@ -18,18 +18,18 @@ description: Program
 | 10:50 - 11:10 | Yuga Hirai | Multi-Yoked Surface Codes | TBA |
 | 11:10 - 11:30 | Hiroki Kuwata | Limitations and Applications of Syndrome-Dependent Logical Gates | TBA |
 | 11:30 - 13:00 | Lunch Break | | |
+| 13:00 - 14:00 | Poster Session | | |
 | | **JST–A\*STAR Project Session** | | |
-| 13:00 - 13:40 | Yuxuan Du | Advancing Quantum Computing: From Statistical Learning to AI Scientists | TBA |
-| 13:40 - 14:00 | Yiming Lu | TBA | TBA |
-| 14:00 - 14:20 | TBA | TBA | TBA |
-| 14:20 - 14:30 | Break | | |
+| 14:00 - 14:40 | Yuxuan Du | Advancing Quantum Computing: From Statistical Learning to AI Scientists | TBA |
+| 14:40 - 15:00 | Yiming Lu | TBA | TBA |
+| 15:00 - 15:20 | TBA | TBA | TBA |
+| 15:20 - 15:30 | Break | | |
 | | **Quantum Algorithms and Simulation** | | |
-| 14:30 - 14:50 | Naoki Negishi (invited talk, time tentative) | TBA | TBA |
-| 14:50 - 15:10 | Shintaro Ae | Theory of Randomized Block Encoding | TBA |
-| 15:10 - 15:30 | Koichi Miyamoto | Quantum algorithms for high-dimensional linear and nonlinear stochastic differential equations | TBA |
-| 15:30 - 15:50 | Mauro Cainelli | Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources | TBA |
-| 15:50 - 16:00 | Poster Setup | | |
-| 16:00 - 17:00 | Poster Session | | |
+| 15:30 - 15:50 | Naoki Negishi (invited talk, time tentative) | TBA | TBA |
+| 15:50 - 16:10 | Shintaro Ae | Theory of Randomized Block Encoding | TBA |
+| 16:10 - 16:30 | Koichi Miyamoto | Quantum algorithms for high-dimensional linear and nonlinear stochastic differential equations | TBA |
+| 16:30 - 16:50 | Mauro Cainelli | Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources | TBA |
+| 16:50 - 17:00 | Break | | |
 | 17:00 - | Reception (to be confirmed) | | |
 
 ### December 15 (Tue)
@@ -56,7 +56,7 @@ description: Program
 
 ## Poster Session
 
-The poster session is scheduled for 16:00–17:00 JST on December 14.
+The poster session is scheduled for 13:00–14:00 JST on December 14.
 
 | Poster | Presenter | Title |
 |--------|-----------|-------|
