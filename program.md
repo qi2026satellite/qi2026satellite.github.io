@@ -63,7 +63,7 @@ description: Program
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum ELSI</th></tr>
-    <tr><td>13:20 - 14:05</td><td>Mauritz Kop (invited talk)</td><td>Quantum-ELSPI: A Metaparadigmatic Approach</td><td>TBA</td></tr>
+    <tr><td>13:20 - 14:05</td><td>Mauritz Kop (invited talk, online)</td><td>Quantum-ELSPI: A Metaparadigmatic Approach</td><td>TBA</td></tr>
     <tr><td>14:05 - 14:20</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
     <tr><td>14:20 - 14:35</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
     <tr><td>14:35 - 14:50</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
