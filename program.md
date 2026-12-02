@@ -24,8 +24,8 @@ description: Program
 | 14:00 - 14:20 | TBA | TBA | TBA |
 | 14:20 - 14:30 | Break | | |
 | | **Quantum Algorithms and Simulation** | | |
-| 14:30 - 14:50 | Shintaro Ae | Theory of Randomized Block Encoding | TBA |
-| 14:50 - 15:10 | Naoki Negishi (invited talk, time tentative) | TBA | TBA |
+| 14:30 - 14:50 | Naoki Negishi (invited talk, time tentative) | TBA | TBA |
+| 14:50 - 15:10 | Shintaro Ae | Theory of Randomized Block Encoding | TBA |
 | 15:10 - 15:30 | Koichi Miyamoto | Quantum algorithms for high-dimensional linear and nonlinear stochastic differential equations | TBA |
 | 15:30 - 15:50 | Mauro Cainelli | Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources | TBA |
 | 15:50 - 16:00 | Poster Setup | | |
