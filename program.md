@@ -59,24 +59,24 @@ description: Program
     <tr><td>11:40 - 12:25</td><td>Noboru Kunihiro (invited talk)</td><td>Quantum Cryptanalysis of Public-Key Cryptography and the Transition to PQC</td><td>TBA</td></tr>
   </tbody>
   <tbody>
-    <tr class="program-break"><td>12:25 - 13:20</td><td colspan="3">Lunch Break</td></tr>
+    <tr class="program-break"><td>12:25 - 14:00</td><td colspan="3">Lunch Break</td></tr>
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum ELSI</th></tr>
-    <tr><td>13:20 - 14:05</td><td>Mauritz Kop (invited talk, online)</td><td>Quantum-ELSPI: A Metaparadigmatic Approach</td><td>TBA</td></tr>
-    <tr><td>14:05 - 14:20</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
-    <tr><td>14:20 - 14:35</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
-    <tr><td>14:35 - 14:50</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
-    <tr class="program-break"><td>14:50 - 15:00</td><td colspan="3">Break</td></tr>
+    <tr><td>14:00 - 14:45</td><td>Mauritz Kop (invited talk, online)</td><td>Quantum-ELSPI: A Metaparadigmatic Approach</td><td>TBA</td></tr>
+    <tr><td>14:45 - 15:00</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
+    <tr><td>15:00 - 15:15</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
+    <tr><td>15:15 - 15:30</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
+    <tr class="program-break"><td>15:30 - 15:40</td><td colspan="3">Break</td></tr>
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum State Measurement and Verification</th></tr>
-    <tr><td>15:00 - 15:20</td><td>Yuki Koizumi</td><td>Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry</td><td>TBA</td></tr>
-    <tr><td>15:20 - 15:40</td><td>Nayuta Takemori</td><td>Benchmarking common randomized measurement with approximate reference states</td><td>TBA</td></tr>
-    <tr><td>15:40 - 16:00</td><td>Contributed talk (TBA)</td><td>TBA</td><td>TBA</td></tr>
+    <tr><td>15:40 - 16:00</td><td>Yuki Koizumi</td><td>Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry</td><td>TBA</td></tr>
+    <tr><td>16:00 - 16:20</td><td>Nayuta Takemori</td><td>Benchmarking common randomized measurement with approximate reference states</td><td>TBA</td></tr>
+    <tr><td>16:20 - 16:40</td><td>Contributed talk (TBA)</td><td>TBA</td><td>TBA</td></tr>
   </tbody>
   <tbody>
-    <tr class="program-activity"><td>16:00 -</td><td colspan="3">Hardware Tour &amp; Free Discussion</td></tr>
+    <tr class="program-activity"><td>16:40 -</td><td colspan="3">Hardware Tour &amp; Free Discussion</td></tr>
   </tbody>
 </table>
 
