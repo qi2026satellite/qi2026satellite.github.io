@@ -10,12 +10,12 @@ description: Program
 
 ### December 14 (Mon)
 
-<table>
+<table class="program-timetable">
   <thead>
     <tr><th scope="col">Time</th><th scope="col">Speaker</th><th scope="col">Title</th><th scope="col">Chair</th></tr>
   </thead>
   <tbody>
-    <tr class="program-activity"><td>10:00 - 10:05</td><td colspan="3"><strong>Opening</strong></td></tr>
+    <tr class="program-activity"><td>10:00 - 10:05</td><td colspan="3">Opening</td></tr>
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Fault-Tolerant Quantum Computing</th></tr>
@@ -24,15 +24,15 @@ description: Program
     <tr><td>11:10 - 11:30</td><td>Hiroki Kuwata</td><td>Limitations and Applications of Syndrome-Dependent Logical Gates</td><td>TBA</td></tr>
   </tbody>
   <tbody>
-    <tr class="program-break"><td>11:30 - 13:00</td><td colspan="3"><strong>Lunch Break</strong></td></tr>
-    <tr class="program-activity"><td>13:00 - 14:00</td><td colspan="3"><strong>Poster Session</strong></td></tr>
+    <tr class="program-break"><td>11:30 - 13:00</td><td colspan="3">Lunch Break</td></tr>
+    <tr class="program-activity"><td>13:00 - 14:00</td><td colspan="3">Poster Session</td></tr>
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">JST–A*STAR Project Session</th></tr>
     <tr><td>14:00 - 14:40</td><td>Yuxuan Du</td><td>Advancing Quantum Computing: From Statistical Learning to AI Scientists</td><td>TBA</td></tr>
     <tr><td>14:40 - 15:00</td><td>Yiming Lu</td><td>TBA</td><td>TBA</td></tr>
     <tr><td>15:00 - 15:20</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
-    <tr class="program-break"><td>15:20 - 15:30</td><td colspan="3"><strong>Break</strong></td></tr>
+    <tr class="program-break"><td>15:20 - 15:30</td><td colspan="3">Break</td></tr>
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum Algorithms and Simulation</th></tr>
@@ -40,14 +40,14 @@ description: Program
     <tr><td>15:50 - 16:10</td><td>Shintaro Ae</td><td>Theory of Randomized Block Encoding</td><td>TBA</td></tr>
     <tr><td>16:10 - 16:30</td><td>Koichi Miyamoto</td><td>Quantum algorithms for high-dimensional linear and nonlinear stochastic differential equations</td><td>TBA</td></tr>
     <tr><td>16:30 - 16:50</td><td>Mauro Cainelli</td><td>Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources</td><td>TBA</td></tr>
-    <tr class="program-break"><td>16:50 - 17:00</td><td colspan="3"><strong>Break</strong></td></tr>
-    <tr class="program-activity"><td>17:00 -</td><td colspan="3"><strong>Reception (to be confirmed)</strong></td></tr>
+    <tr class="program-break"><td>16:50 - 17:00</td><td colspan="3">Break</td></tr>
+    <tr class="program-activity"><td>17:00 -</td><td colspan="3">Reception (to be confirmed)</td></tr>
   </tbody>
 </table>
 
 ### December 15 (Tue)
 
-<table>
+<table class="program-timetable">
   <thead>
     <tr><th scope="col">Time</th><th scope="col">Speaker</th><th scope="col">Title</th><th scope="col">Chair</th></tr>
   </thead>
@@ -55,11 +55,11 @@ description: Program
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum Cryptography and Cryptanalysis</th></tr>
     <tr><td>10:00 - 10:45</td><td>Adam Zalcman (invited talk)</td><td>Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations</td><td>TBA</td></tr>
     <tr><td>10:45 - 11:30</td><td>André Schrottenloher (invited talk)</td><td>TBA</td><td>TBA</td></tr>
-    <tr class="program-break"><td>11:30 - 11:40</td><td colspan="3"><strong>Break</strong></td></tr>
+    <tr class="program-break"><td>11:30 - 11:40</td><td colspan="3">Break</td></tr>
     <tr><td>11:40 - 12:25</td><td>Noboru Kunihiro (invited talk)</td><td>Quantum Cryptanalysis of Public-Key Cryptography and the Transition to PQC</td><td>TBA</td></tr>
   </tbody>
   <tbody>
-    <tr class="program-break"><td>12:25 - 13:20</td><td colspan="3"><strong>Lunch Break</strong></td></tr>
+    <tr class="program-break"><td>12:25 - 13:20</td><td colspan="3">Lunch Break</td></tr>
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum ELSI</th></tr>
@@ -67,7 +67,7 @@ description: Program
     <tr><td>14:05 - 14:20</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
     <tr><td>14:20 - 14:35</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
     <tr><td>14:35 - 14:50</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
-    <tr class="program-break"><td>14:50 - 15:00</td><td colspan="3"><strong>Break</strong></td></tr>
+    <tr class="program-break"><td>14:50 - 15:00</td><td colspan="3">Break</td></tr>
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum State Measurement and Verification</th></tr>
@@ -76,7 +76,7 @@ description: Program
     <tr><td>15:40 - 16:00</td><td>Contributed talk (TBA)</td><td>TBA</td><td>TBA</td></tr>
   </tbody>
   <tbody>
-    <tr class="program-activity"><td>16:00 -</td><td colspan="3"><strong>Hardware Tour &amp; Free Discussion</strong></td></tr>
+    <tr class="program-activity"><td>16:00 -</td><td colspan="3">Hardware Tour &amp; Free Discussion</td></tr>
   </tbody>
 </table>
 

@@ -3,18 +3,23 @@
 
 @import 'jekyll-theme-cayman';
 
-.main-content .program-session-heading {
-  color: $header-bg-color-secondary;
-  background-color: $code-bg-color;
-  text-align: left;
-}
+.main-content .program-timetable {
+  .program-session-heading {
+    color: $header-heading-color;
+    background-color: $header-bg-color-secondary;
+    text-align: left;
+  }
 
-.main-content .program-break {
-  color: #694514;
-  background-color: #fff3db;
-}
+  > tbody > tr > td:nth-child(2):not([colspan]) {
+    color: #263f53;
+    font-weight: 600;
+  }
 
-.main-content .program-activity {
-  color: #245840;
-  background-color: #eaf5ee;
+  .program-break {
+    background-color: #f6f7f8;
+  }
+
+  .program-activity {
+    background-color: #f1f6f3;
+  }
 }
