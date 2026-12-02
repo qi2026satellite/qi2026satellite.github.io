@@ -10,49 +10,75 @@ description: Program
 
 ### December 14 (Mon)
 
-| Time | Speaker | Title | Chair |
-|------|---------|-------|-------|
-| 10:00 - 10:05 | Opening | | |
-| | **Fault-Tolerant Quantum Computing** | | |
-| 10:05 - 10:50 | Dmitri Maslov (invited talk) | TBA | TBA |
-| 10:50 - 11:10 | Yuga Hirai | Multi-Yoked Surface Codes | TBA |
-| 11:10 - 11:30 | Hiroki Kuwata | Limitations and Applications of Syndrome-Dependent Logical Gates | TBA |
-| 11:30 - 13:00 | Lunch Break | | |
-| 13:00 - 14:00 | Poster Session | | |
-| | **JST–A\*STAR Project Session** | | |
-| 14:00 - 14:40 | Yuxuan Du | Advancing Quantum Computing: From Statistical Learning to AI Scientists | TBA |
-| 14:40 - 15:00 | Yiming Lu | TBA | TBA |
-| 15:00 - 15:20 | TBA | TBA | TBA |
-| 15:20 - 15:30 | Break | | |
-| | **Quantum Algorithms and Simulation** | | |
-| 15:30 - 15:50 | Naoki Negishi (invited talk, time tentative) | TBA | TBA |
-| 15:50 - 16:10 | Shintaro Ae | Theory of Randomized Block Encoding | TBA |
-| 16:10 - 16:30 | Koichi Miyamoto | Quantum algorithms for high-dimensional linear and nonlinear stochastic differential equations | TBA |
-| 16:30 - 16:50 | Mauro Cainelli | Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources | TBA |
-| 16:50 - 17:00 | Break | | |
-| 17:00 - | Reception (to be confirmed) | | |
+<table>
+  <thead>
+    <tr><th scope="col">Time</th><th scope="col">Speaker</th><th scope="col">Title</th><th scope="col">Chair</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>10:00 - 10:05</td><td>Opening</td><td></td><td></td></tr>
+  </tbody>
+  <tbody>
+    <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Fault-Tolerant Quantum Computing</th></tr>
+    <tr><td>10:05 - 10:50</td><td>Dmitri Maslov (invited talk)</td><td>TBA</td><td>TBA</td></tr>
+    <tr><td>10:50 - 11:10</td><td>Yuga Hirai</td><td>Multi-Yoked Surface Codes</td><td>TBA</td></tr>
+    <tr><td>11:10 - 11:30</td><td>Hiroki Kuwata</td><td>Limitations and Applications of Syndrome-Dependent Logical Gates</td><td>TBA</td></tr>
+  </tbody>
+  <tbody>
+    <tr><td>11:30 - 13:00</td><td>Lunch Break</td><td></td><td></td></tr>
+    <tr><td>13:00 - 14:00</td><td>Poster Session</td><td></td><td></td></tr>
+  </tbody>
+  <tbody>
+    <tr><th class="program-session-heading" scope="rowgroup" colspan="4">JST–A*STAR Project Session</th></tr>
+    <tr><td>14:00 - 14:40</td><td>Yuxuan Du</td><td>Advancing Quantum Computing: From Statistical Learning to AI Scientists</td><td>TBA</td></tr>
+    <tr><td>14:40 - 15:00</td><td>Yiming Lu</td><td>TBA</td><td>TBA</td></tr>
+    <tr><td>15:00 - 15:20</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
+    <tr><td>15:20 - 15:30</td><td>Break</td><td></td><td></td></tr>
+  </tbody>
+  <tbody>
+    <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum Algorithms and Simulation</th></tr>
+    <tr><td>15:30 - 15:50</td><td>Naoki Negishi (invited talk, time tentative)</td><td>TBA</td><td>TBA</td></tr>
+    <tr><td>15:50 - 16:10</td><td>Shintaro Ae</td><td>Theory of Randomized Block Encoding</td><td>TBA</td></tr>
+    <tr><td>16:10 - 16:30</td><td>Koichi Miyamoto</td><td>Quantum algorithms for high-dimensional linear and nonlinear stochastic differential equations</td><td>TBA</td></tr>
+    <tr><td>16:30 - 16:50</td><td>Mauro Cainelli</td><td>Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources</td><td>TBA</td></tr>
+    <tr><td>16:50 - 17:00</td><td>Break</td><td></td><td></td></tr>
+    <tr><td>17:00 -</td><td>Reception (to be confirmed)</td><td></td><td></td></tr>
+  </tbody>
+</table>
 
 ### December 15 (Tue)
 
-| Time | Speaker | Title | Chair |
-|------|---------|-------|-------|
-| | **Quantum Cryptography and Cryptanalysis** | | |
-| 10:00 - 10:45 | Adam Zalcman (invited talk) | Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations | TBA |
-| 10:45 - 11:30 | André Schrottenloher (invited talk) | TBA | TBA |
-| 11:30 - 11:40 | Break | | |
-| 11:40 - 12:25 | Noboru Kunihiro (invited talk) | Quantum Cryptanalysis of Public-Key Cryptography and the Transition to PQC | TBA |
-| 12:25 - 13:20 | Lunch Break | | |
-| | **Quantum ELSI** | | |
-| 13:20 - 14:05 | Mauritz Kop (invited talk) | TBA | TBA |
-| 14:05 - 14:20 | Speaker TBA | Quantum ELSI talk from The University of Osaka | TBA |
-| 14:20 - 14:35 | Speaker TBA | Quantum ELSI talk from The University of Osaka | TBA |
-| 14:35 - 14:50 | Speaker TBA | Quantum ELSI talk from The University of Osaka | TBA |
-| 14:50 - 15:00 | Break | | |
-| | **Quantum State Measurement and Verification** | | |
-| 15:00 - 15:20 | Yuki Koizumi | Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry | TBA |
-| 15:20 - 15:40 | Nayuta Takemori | Benchmarking common randomized measurement with approximate reference states | TBA |
-| 15:40 - 16:00 | Contributed talk (TBA) | TBA | TBA |
-| 16:00 - | Hardware Tour & Free Discussion | | |
+<table>
+  <thead>
+    <tr><th scope="col">Time</th><th scope="col">Speaker</th><th scope="col">Title</th><th scope="col">Chair</th></tr>
+  </thead>
+  <tbody>
+    <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum Cryptography and Cryptanalysis</th></tr>
+    <tr><td>10:00 - 10:45</td><td>Adam Zalcman (invited talk)</td><td>Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations</td><td>TBA</td></tr>
+    <tr><td>10:45 - 11:30</td><td>André Schrottenloher (invited talk)</td><td>TBA</td><td>TBA</td></tr>
+    <tr><td>11:30 - 11:40</td><td>Break</td><td></td><td></td></tr>
+    <tr><td>11:40 - 12:25</td><td>Noboru Kunihiro (invited talk)</td><td>Quantum Cryptanalysis of Public-Key Cryptography and the Transition to PQC</td><td>TBA</td></tr>
+  </tbody>
+  <tbody>
+    <tr><td>12:25 - 13:20</td><td>Lunch Break</td><td></td><td></td></tr>
+  </tbody>
+  <tbody>
+    <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum ELSI</th></tr>
+    <tr><td>13:20 - 14:05</td><td>Mauritz Kop (invited talk)</td><td>TBA</td><td>TBA</td></tr>
+    <tr><td>14:05 - 14:20</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
+    <tr><td>14:20 - 14:35</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
+    <tr><td>14:35 - 14:50</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
+    <tr><td>14:50 - 15:00</td><td>Break</td><td></td><td></td></tr>
+  </tbody>
+  <tbody>
+    <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum State Measurement and Verification</th></tr>
+    <tr><td>15:00 - 15:20</td><td>Yuki Koizumi</td><td>Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry</td><td>TBA</td></tr>
+    <tr><td>15:20 - 15:40</td><td>Nayuta Takemori</td><td>Benchmarking common randomized measurement with approximate reference states</td><td>TBA</td></tr>
+    <tr><td>15:40 - 16:00</td><td>Contributed talk (TBA)</td><td>TBA</td><td>TBA</td></tr>
+  </tbody>
+  <tbody>
+    <tr><td>16:00 -</td><td>Hardware Tour &amp; Free Discussion</td><td></td><td></td></tr>
+  </tbody>
+</table>
 
 ## Poster Session
 

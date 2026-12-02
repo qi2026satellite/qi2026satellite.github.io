@@ -2,3 +2,9 @@
 ---
 
 @import 'jekyll-theme-cayman';
+
+.main-content .program-session-heading {
+  color: $header-bg-color-secondary;
+  background-color: $code-bg-color;
+  text-align: left;
+}
