@@ -54,7 +54,7 @@ description: Program
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum Cryptography and Cryptanalysis</th></tr>
     <tr><td>10:00 - 10:45</td><td>Adam Zalcman (invited talk)</td><td>Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations</td><td>TBA</td></tr>
-    <tr><td>10:45 - 11:30</td><td>André Schrottenloher (invited talk)</td><td>TBA</td><td>TBA</td></tr>
+    <tr><td>10:45 - 11:30</td><td>André Schrottenloher (invited talk)</td><td>Recent advances in quantum circuits for cryptanalysis</td><td>TBA</td></tr>
     <tr class="program-break"><td>11:30 - 11:40</td><td colspan="3">Break</td></tr>
     <tr><td>11:40 - 12:25</td><td>Noboru Kunihiro (invited talk)</td><td>Quantum Cryptanalysis of Public-Key Cryptography and the Transition to PQC</td><td>TBA</td></tr>
   </tbody>
