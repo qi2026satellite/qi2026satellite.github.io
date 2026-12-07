@@ -64,9 +64,14 @@ All times are Japan Standard Time (JST).
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum ELSI</th></tr>
     <tr><td>14:00 - 14:45</td><td>Mauritz Kop (invited talk, online)</td><td>Quantum-ELSPI: A Metaparadigmatic Approach</td><td>TBA</td></tr>
-    <tr><td>14:45 - 15:00</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
-    <tr><td>15:00 - 15:15</td><td>Speaker TBA</td><td>Quantum ELSI talk from The University of Osaka</td><td>TBA</td></tr>
-    <tr class="program-break"><td>15:15 - 15:40</td><td colspan="3">Break</td></tr>
+    <tr><td>14:45 - 15:05</td><td>Sho Morishita (Osaka University)</td><td>Introduction to Projects on Quantum Governance in Japan</td><td>TBA</td></tr>
+    <tr>
+      <td>15:05 - 15:25</td>
+      <td>Haruka Shiina, Marta Jiménez Arévalo, and Shota Nagayama<br>(Keio University Graduate School of Media Design)</td>
+      <td>TBA</td>
+      <td>TBA</td>
+    </tr>
+    <tr class="program-break"><td>15:25 - 15:40</td><td colspan="3">Break</td></tr>
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum State Measurement and Verification</th></tr>
