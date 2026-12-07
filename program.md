@@ -68,7 +68,7 @@ All times are Japan Standard Time (JST).
     <tr>
       <td>15:05 - 15:25</td>
       <td>Haruka Shiina, Marta Jiménez Arévalo, and Shota Nagayama<br>(Keio University Graduate School of Media Design)</td>
-      <td>TBA</td>
+      <td>Speculative Perspectives on Quantum Futures</td>
       <td>TBA</td>
     </tr>
     <tr class="program-break"><td>15:25 - 15:40</td><td colspan="3">Break</td></tr>
