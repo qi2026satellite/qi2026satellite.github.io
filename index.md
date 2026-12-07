@@ -19,13 +19,13 @@ We also plan a hardware tour or informal discussion session to promote further c
 
 ## Program
 
-A tentative program is now available. The program includes:
+The program includes:
 - **Invited Talks**
 - **Contributed Talks**
 - **Poster Session**
 - **Hardware Tour / Free Discussion**
 
-**Program details:** [See here for the tentative program](program.html)
+**Program details:** [View the full program](program.html)
 
 ## Registration
 
