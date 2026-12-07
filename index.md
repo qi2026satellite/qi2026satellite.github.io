@@ -15,7 +15,8 @@ We also plan a hardware tour or informal discussion session to promote further c
 
 - **Date:** December 14 (Mon) and 15 (Tue), 2026
 - **Location:** Nambu Yoichiro Hall, Toyonaka Campus, The University of Osaka
-- Detailed access information can be found here: [Official English Map](https://www.es.osaka-u.ac.jp/en/accessmap/index.html)
+- **Venue access:** [Access map to Nambu Yoichiro Hall (PDF)](access-map.pdf)
+- **Campus directions:** [Official English Map](https://www.es.osaka-u.ac.jp/en/accessmap/index.html)
 
 ## Program
 
