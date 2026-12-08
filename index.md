@@ -23,7 +23,7 @@ We also plan a hardware tour or informal discussion session to promote further c
 The program includes:
 - **Invited Talks**
 - **Contributed Talks**
-- **Poster Session**
+- **[Poster Session](program.html#poster-session)**
 - **Hardware Tour / Free Discussion**
 
 **Program details:** [View the full program](program.html)

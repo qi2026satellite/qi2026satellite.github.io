@@ -88,6 +88,8 @@ All times are Japan Standard Time (JST).
 
 The poster session is scheduled for 13:00–14:00 JST on December 14.
 
+The poster boards have a display area of **900 mm wide × 1,532 mm high**. **A0 posters in portrait orientation (841 mm × 1,189 mm)** fit on these boards.
+
 | Poster | Presenter | Title |
 |--------|-----------|-------|
 | P1 | Cheng-Yun Hsieh | Certifying Logical Error Rate Upper Bounds for Surface Code Quantum Memory |
