@@ -31,7 +31,7 @@ All times are Japan Standard Time (JST).
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">JST–A*STAR Project Session</th></tr>
     <tr><td>14:00 - 14:40</td><td>Yuxuan Du</td><td>Advancing Quantum Computing: From Statistical Learning to AI Scientists</td><td>TBA</td></tr>
     <tr><td>14:40 - 15:00</td><td>Yiming Lu</td><td>Near-optimal classical surrogates for learning quantum dynamics</td><td>TBA</td></tr>
-    <tr><td>15:00 - 15:20</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
+    <tr><td>15:00 - 15:20</td><td>Kosuke Mitarai</td><td>TBA</td><td>TBA</td></tr>
     <tr class="program-break"><td>15:20 - 15:30</td><td colspan="3">Break</td></tr>
   </tbody>
   <tbody>
