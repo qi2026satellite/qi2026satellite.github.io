@@ -75,9 +75,9 @@ All times are Japan Standard Time (JST).
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Quantum State Measurement and Verification</th></tr>
-    <tr><td>15:40 - 16:00</td><td>Yuki Koizumi</td><td>Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry</td><td>Keisuke Fujii</td></tr>
-    <tr><td>16:00 - 16:20</td><td>Ryo Takakura</td><td>Benchmarking common randomized measurement with approximate reference states</td><td>Keisuke Fujii</td></tr>
-    <tr><td>16:20 - 16:40</td><td>Contributed talk (TBA)</td><td>TBA</td><td>Keisuke Fujii</td></tr>
+    <tr><td>15:40 - 16:00</td><td>Yuki Koizumi</td><td>Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry</td><td>Koichi Miyamoto</td></tr>
+    <tr><td>16:00 - 16:20</td><td>Ryo Takakura</td><td>Benchmarking common randomized measurement with approximate reference states</td><td>Koichi Miyamoto</td></tr>
+    <tr><td>16:20 - 16:40</td><td>Contributed talk (TBA)</td><td>TBA</td><td>Koichi Miyamoto</td></tr>
   </tbody>
   <tbody>
     <tr class="program-activity"><td>16:40 -</td><td colspan="3">Hardware Tour &amp; Free Discussion</td></tr>
