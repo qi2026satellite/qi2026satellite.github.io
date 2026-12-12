@@ -19,7 +19,7 @@ All times are Japan Standard Time (JST).
   </tbody>
   <tbody>
     <tr><th class="program-session-heading" scope="rowgroup" colspan="4">Fault-Tolerant Quantum Computing</th></tr>
-    <tr><td>10:05 - 10:50</td><td>Dmitri Maslov (invited talk)</td><td>TBA</td><td>Keisuke Fujii</td></tr>
+    <tr><td>10:05 - 10:50</td><td>Dmitri Maslov (invited talk)</td><td>Compilers &amp; Transpilers: Optimizing code for various hardware architectures</td><td>Keisuke Fujii</td></tr>
     <tr><td>10:50 - 11:10</td><td>Yuga Hirai</td><td>Multi-Yoked Surface Codes</td><td>Keisuke Fujii</td></tr>
     <tr><td>11:10 - 11:30</td><td>Hiroki Kuwata</td><td>Limitations and Applications of Syndrome-Dependent Logical Gates</td><td>Keisuke Fujii</td></tr>
   </tbody>
